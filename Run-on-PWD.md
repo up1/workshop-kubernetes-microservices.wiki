@@ -15,6 +15,17 @@ $docker run --rm -v $(pwd):/src -w /src maven:3.6.0-jdk-8-alpine mvn clean packa
 ```
 $docker-compose build
 $docker image ls
+
+REPOSITORY                   TAG                  IMAGE ID      CREATED             SIZE
+somkiat/department-service   latest               9d9f21fcf002      27 seconds ago      138MB
+somkiat/company-service      latest               95c910d79483      30 seconds ago      138MB
+```
+
+### 4. Push Docker Image to Docker Hub(Registry)
+```
+$docker login
+$docker image push somkiat/department-service:latest
+$docker image push somkiat/company-service:latest
 ```
 
 
