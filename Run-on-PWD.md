@@ -14,6 +14,7 @@ $docker run --rm -v $(pwd):/src -w /src maven:3.6.0-jdk-8-alpine mvn clean packa
 ### 3. Create Docker Image with Docker Compose
 ```
 $docker-compose build
+$docker image ls
 ```
 
 
