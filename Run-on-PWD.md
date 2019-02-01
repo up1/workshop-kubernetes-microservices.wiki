@@ -11,4 +11,9 @@ $cd workshop-kubernetes-microservices
 $docker run --rm -v $(pwd):/src -w /src maven:3.6.0-jdk-8-alpine mvn clean package
 ```
 
+### 3. Create Docker Image with Docker Compose
+```
+$docker-compose build
+```
+
 
